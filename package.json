@@ -1,0 +1,28 @@
+{
+  "name": "weatherapptwo",
+  "version": "1.0.0",
+  "description": "It is weather app used OPENWEATHER for API and API Key for live data .",
+
+  "scripts": {
+    "start":"parcel index.html",
+    "build":"parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psvsai/weatherAPP.git"
+  },
+  "author": "psvsai",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/psvsai/weatherAPP/issues"
+  },
+  "homepage": "https://github.com/psvsai/weatherAPP#readme",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
